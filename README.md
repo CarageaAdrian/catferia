@@ -54,7 +54,7 @@ Follow these instructions to get the project up and running on your local machin
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/catferia.git
+git clone https://github.com/CarageaAdrian/catferia.git
 cd catferia
 ```
 
